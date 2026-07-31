@@ -1,0 +1,6 @@
+{
+  "name": "HarristeSound",
+  "description": "Un clone de Spotify dédié aux cantiques et chorales de l'Église Harriste. Inscription auditeur (Premium option) et chorale avec circuit de validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

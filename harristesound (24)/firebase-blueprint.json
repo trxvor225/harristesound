@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "cantiques": {
+      "title": "Cantique",
+      "description": "Cantiques uploadés par les chorales et accessibles par tous",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "choraleName": { "type": "string" },
+        "album": { "type": "string" },
+        "category": { "type": "string" },
+        "audioUrl": { "type": "string" },
+        "coverUrl": { "type": "string" },
+        "duration": { "type": "number" },
+        "lyrics": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "chorales": {
+      "title": "Chorale",
+      "description": "Profils des chorales enregistrées et leur statut de souscription",
+      "properties": {
+        "nomChorale": { "type": "string" },
+        "paroisse": { "type": "string" },
+        "responsable": { "type": "string" },
+        "telephone": { "type": "string" },
+        "email": { "type": "string" },
+        "status": { "type": "string" },
+        "paid": { "type": "boolean" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "pendingChorales": {
+      "title": "PendingChorale",
+      "description": "Demandes d'inscription en attente de validation",
+      "properties": {
+        "id": { "type": "string" },
+        "nomChorale": { "type": "string" },
+        "paroisse": { "type": "string" },
+        "responsable": { "type": "string" },
+        "telephone": { "type": "string" },
+        "email": { "type": "string" },
+        "status": { "type": "string" },
+        "submittedAt": { "type": "string" }
+      }
+    }
+  }
+}
